@@ -1,6 +1,10 @@
 User-agent: *
 Allow: /
-Disallow: /booking-success
 Disallow: /admin
+Disallow: /api/
+Disallow: /booking-success
+Disallow: /booking-confirmation
+Disallow: /checkout
+Disallow: /cart
 
 Sitemap: https://nextlevelevents.in/sitemap.xml

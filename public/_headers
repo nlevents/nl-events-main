@@ -28,3 +28,18 @@
 # so a "/*" no-cache/no-store line is combined with the /assets/* line above
 # instead of being overridden by it, and "no-store" also disables the browser's
 # back/forward cache.
+
+/admin
+  X-Robots-Tag: noindex, nofollow
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+/booking-success
+  X-Robots-Tag: noindex
+/checkout
+  X-Robots-Tag: noindex
+/booking-confirmation
+  X-Robots-Tag: noindex
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600

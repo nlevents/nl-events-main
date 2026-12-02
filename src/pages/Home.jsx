@@ -466,8 +466,8 @@ function DeferredHomeContent({ children, rootMargin = "900px" }) {
 
 export default function Home() {
   usePageMeta(
-    "Next Level Events — Event Planning, Weddings, Birthdays & Celebrations",
-    "Plan weddings, birthdays, corporate events and celebrations with Next Level Events."
+    "Next Level Events | Wedding & Event Planners in Ranchi",
+    "Next Level Events plans weddings, birthdays, corporate events and celebrations in Ranchi and across Jharkhand. Premium décor and end-to-end management."
   );
 
   return (

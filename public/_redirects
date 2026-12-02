@@ -1,3 +1,23 @@
+# 0) Old WordPress site leftovers (e.g. the "Hello world!" post Google still
+#    shows). 410 Gone tells Google to drop them from the index quickly.
+/hello-world            /404.html  410
+/hello-world/*          /404.html  410
+/sample-page            /404.html  410
+/sample-page/*          /404.html  410
+/wp-admin/*             /404.html  410
+/wp-content/*           /404.html  410
+/wp-includes/*          /404.html  410
+/wp-json/*              /404.html  410
+/wp-login.php           /404.html  410
+/xmlrpc.php             /404.html  410
+/feed                   /404.html  410
+/feed/*                 /404.html  410
+/comments/feed          /404.html  410
+/category/*             /404.html  410
+/author/*               /404.html  410
+/ p=:id                 /404.html  410
+/ page_id=:id           /404.html  410
+
 # 1) API calls go to the Netlify Function before anything else.
 /api/*  /.netlify/functions/api/:splat  200
 
